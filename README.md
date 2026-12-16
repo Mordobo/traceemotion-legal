@@ -7,4 +7,5 @@ Public pages for the TraceEmotion app by MORDOBO TECHNOLOGIES LLC, served with G
 - Soporte: https://mordobo.github.io/traceemotion-legal/es/soporte/
 - Support: https://mordobo.github.io/traceemotion-legal/en/support/
 
-Version 1.0, effective November 9, 2026.
+Privacy policy version 1.1 (December 2026): non-personalized ads from Google AdMob from version 1.1.0 of
+the app. Version 1.0 was effective November 9, 2026.

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy · TraceEmotion</title>
-<meta name="description" content="How TraceEmotion handles your data: no account, it stays on the phone, and in the system backup if you have it turned on.">
+<meta name="description" content="How TraceEmotion handles your data: no account, your mood, journal and sessions stay on the phone; non-personalized ads from Google AdMob.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#1b151c" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#fbf7fa" media="(prefers-color-scheme: light)">
@@ -109,8 +109,8 @@ footer .wrap { padding-top: 20px; padding-bottom: 32px; display: flex; flex-wrap
 <main id="content"><div class="wrap">
 
 <h1>TraceEmotion Privacy Policy</h1>
-<p class="meta"><strong>Version 1.0 · Effective November 9, 2026</strong></p>
-<p class="meta">Changelog: v1 (November 9, 2026) — first published version.</p>
+<p class="meta"><strong>Version 1.1 · December 2026 · Applies from version 1.1.0 of the app</strong></p>
+<p class="meta">Changelog: v1.1 (December 2026) — non-personalized ads from Google AdMob from version 1.1.0 of the app (sections 2.6, 3, 4, 5, 6, 7 and 8); precisions on what the update check sends, the installation identifier, what the Android backup leaves out, where the exported file stays, the notification permission after a restore and the Android permissions. v1 (November 9, 2026) — first published version.</p>
 <nav class="toc" aria-label="Contents"><details><summary>Contents</summary><ol>
 <li><a href="#1">1. Who is responsible</a></li>
 <li><a href="#2">2. What data the app uses and where it is stored</a></li>
@@ -131,10 +131,11 @@ footer .wrap { padding-top: 20px; padding-bottom: 32px; display: flex; flex-wrap
 <h2 id="summary">Summary</h2>
 <ul>
 <li>There is no account. Your mood, journal, name and practice history stay on the phone.</li>
-<li>TraceEmotion does not receive them and does not sell them. There is no analytics and no advertising.</li>
+<li>TraceEmotion does not receive them and does not sell them, and they are never part of an ad. There is no analytics.</li>
+<li>From version 1.1.0, the app shows non-personalized ads from Google AdMob, never while you write or look back on your mood or journal, and never during a practice. The phone's advertising identifier is not used. Google receives technical data with each ad request (section 2.6).</li>
 <li>If your phone's backup is on, Google or Apple may keep a copy in your account. We cannot read it.</li>
 <li>When it opens, the app requests a public catalogue (the practices and the sounds) from a server in Frankfurt. That request does not include your mood, your journal or your name.</li>
-<li>To check for updates, the app sends an installation identifier, the platform and the version. It is not the advertising identifier.</li>
+<li>To check for updates, the app sends an installation identifier, the platform, the version and technical details of the update it runs. It is not the advertising identifier.</li>
 <li>Practice and mood reminders are local notifications. They are scheduled only if you turn them on.</li>
 <li>From Settings you can export a JSON copy, or delete moods, the journal, sessions and saved items. Your name and settings stay.</li>
 <li>It is not a medical device.</li>
@@ -152,7 +153,7 @@ footer .wrap { padding-top: 20px; padding-bottom: 32px; display: flex; flex-wrap
 </section>
 <section>
 <h2 id="2">2. What data the app uses and where it is stored</h2>
-<p>What you write is stored in the app's private storage on the phone. The app is set up so that this information is included in the system backup: on Android, Google's backup, if you have it on; on iPhone, iCloud or the computer backup, if you have it on. You can turn that off in the system settings. We have no access to that copy.</p>
+<p>What you write is stored in the app's private storage on the phone. The app is set up so that this information is included in the system backup: on Android, Google's backup, if you have it on; on iPhone, iCloud or the computer backup, if you have it on. You can turn that off in the system settings. We have no access to that copy. On Android, the backup leaves out the app updates the phone has already downloaded and the installation identifier: after a restore, the app downloads its update again.</p>
 <h3 id="2-1">2.1 Profile and settings</h3>
 <table><tbody>
 <tr><th scope="row">What it includes</th><td>Your name, if you type one. The theme (system, dark or light) and the language (Spanish or English). Your onboarding answers: what you want to use the app for, your level, the minutes you prefer and the days you plan. Whether you turn on the practice reminder and at which time (8:00, 14:00 or 21:30), and whether you turn on the 20:00 mood check-in. Whether you want sounds and vibration.</td></tr>
@@ -171,24 +172,36 @@ footer .wrap { padding-top: 20px; padding-bottom: 32px; display: flex; flex-wrap
 <h3 id="2-3">2.3 What the app does not do</h3>
 <ul>
 <li>It does not ask for an account or a sign-in.</li>
-<li>It does not include analytics, advertising or a crash-reporting SDK.</li>
+<li>It does not include analytics or a crash-reporting SDK. Ads are described in section 2.6.</li>
 <li>It does not ask for location, camera, microphone, contacts or photos. The microphone permission is blocked: the app plays sound, it does not record.</li>
-<li>It does not ask permission to track you across other companies' apps and websites.</li>
+<li>It does not ask permission to track you across other companies' apps and websites, and it does not use the phone's advertising identifier.</li>
 <li>It does not sell data. This version has no purchases.</li>
 </ul>
-<p>On Android, the permission list can include internet, seeing the network state, notifications, vibration, keeping the phone awake while audio plays, a foreground service for audio playback, and rescheduling reminders after a restart. Notifications are used only if you turn a reminder on, and from Android 13 the system asks you at that moment. The foreground service lets a practice or a mix keep playing with the screen locked, and shows the playback control. On iPhone, the app can ask for notifications when you turn a reminder on, and it declares the background-audio mode for the same reason: so the sound continues with the screen locked.</p>
-<p><strong>Reminders.</strong> If you turn on the practice reminder, the phone schedules a local alert on the days you chose, at 8:00, 14:00 or 21:30. If you turn on the mood check-in, it schedules another at 20:00. They are notifications on the phone itself: there is no push-notification identifier and nothing is sent to a server to display them. You can turn them off in the app or in the system settings.</p>
+<p>On Android, the permission list can include internet, seeing the network state, notifications, vibration, adjusting audio settings for playback, keeping the phone awake while audio plays, a foreground service for audio playback, rescheduling reminders after a restart, and Google Play purchases, which this version does not use. The advertising-identifier permission is blocked. Notifications are used only if you turn a reminder on, and from Android 13 the system asks you at that moment. The foreground service lets a practice or a mix keep playing with the screen locked, and shows the playback control. On iPhone, the app can ask for notifications when you turn a reminder on, and it declares the background-audio mode for the same reason: so the sound continues with the screen locked.</p>
+<p><strong>Reminders.</strong> If you turn on the practice reminder, the phone schedules a local alert on the days you chose, at 8:00, 14:00 or 21:30. If you turn on the mood check-in, it schedules another at 20:00. They are notifications on the phone itself: there is no push-notification identifier and nothing is sent to a server to display them. You can turn them off in the app or in the system settings. If you restore the app from a backup with a reminder on and the phone has not kept your answer to the notification permission, the app asks for it once when it opens, so that it can schedule your reminders again.</p>
 <h3 id="2-4">2.4 Export and delete</h3>
-<p>Settings › Your data › "Export backup" prepares a JSON file of what is saved and opens the phone's share sheet. The file is yours: the app does not upload it. Settings › Your data › "Delete all" asks you to confirm and, if you confirm, deletes moods, the journal, sessions, saved practices, a session left halfway and the saved mix. Your name, theme, language and other settings stay. It cannot be undone inside the app.</p>
+<p>Settings › Your data › "Export backup" prepares a JSON file of what is saved and opens the phone's share sheet. The file is yours: the app does not upload it. The app keeps that file in its temporary folder on the phone, which is not part of the backup, until the next export or "Delete all". The system may empty it sooner. Settings › Your data › "Delete all" asks you to confirm and, if you confirm, deletes moods, the journal, sessions, saved practices, a session left halfway and the saved mix. Your name, theme, language and other settings stay. It cannot be undone inside the app.</p>
 <h3 id="2-5">2.5 What does leave the phone</h3>
 <ul>
 <li><strong>Public catalogue.</strong> When it opens, the app requests the practices, collections, sounds and the app's public configuration from a Supabase project in Frankfurt, Germany (European Union). The request is encrypted (HTTPS) and does not include your name, your mood, your journal or your sessions. Supabase can see the IP address of the connection, as any server can. With no network, the app uses the catalogue bundled inside it. Supabase's policy is at <a href="https://supabase.com/privacy">supabase.com/privacy</a>.</li>
-<li><strong>Update checks.</strong> The app asks Expo's update service whether an update is available. That request includes an identifier for this installation, the platform, the channel and the version. It is not the phone's advertising identifier and it is not tied to your name. Expo's policy is at <a href="https://expo.dev/privacy">expo.dev/privacy</a>.</li>
+<li><strong>Update checks.</strong> When it opens, the app asks Expo's update service whether an update is available. The request is encrypted (HTTPS) and includes an identifier for this installation, the platform, the channel, the version and a few technical identifiers: the one of the update the app is running, the one it came with and, if an update failed to start, that update's. If an update failed to start, the next request also carries the technical message of that error (at most 1,024 characters). None of this includes your name, your moods, your journal or your sessions. The identifier is not the phone's advertising identifier and it is not tied to your name. Expo's policy is at <a href="https://expo.dev/privacy">expo.dev/privacy</a>.</li>
+<li><strong>Ads.</strong> Ad requests go to Google (section 2.6).</li>
 <li><strong>If you write to us</strong> at support@mordobo.com: your email address, what you tell us and what you attach. We use it to reply. The mailbox is on Google (Google Workspace). Do not send us the contents of your journal: we do not need them to help you.</li>
 <li><strong>If you post a review</strong> on Google Play or the App Store, we see the review and the public name on that account, as anyone can, and we can reply there.</li>
 <li><strong>Store reports.</strong> Google Play and App Store Connect can show us aggregated install statistics and, for people who have agreed to share diagnostic data with the store, technical crash reports (model, system version and where it failed). Those reports do not include your name. We do not add a crash SDK of our own.</li>
 <li><strong>If you visit this website:</strong> it does not use cookies or analytics. It is hosted on GitHub Pages (GitHub, Inc.), which may log the IP address of a visit for security, under its own privacy statement. We do not receive those logs.</li>
 </ul>
+<h3 id="2-6">2.6 Ads</h3>
+<p>From version 1.1.0, the app shows ads from Google AdMob (Google LLC) so that it can stay free: a banner on some screens and, at most once a day, a full-screen ad after a practice. Never on the screens where you write or look back on your mood or journal, never during a practice and never during onboarding.</p>
+<table><tbody>
+<tr><th scope="row">What Google receives</th><td>With each ad request, the Google ads SDK in the app sends Google the IP address (from which it estimates an approximate location, such as the country or the city), data about the phone and the app (model, system, language, version), an identifier of the app on this phone (on Android, the app set ID; on iPhone, the identifier for vendor), which ad was shown and whether you tapped it, and the SDK's diagnostic and performance data.</td></tr>
+<tr><th scope="row">What it does not receive</th><td>Your name, your mood, your journal, your sessions or what you practise. The app adds no keywords or other data to the request. The phone's advertising identifier is not used: on Android its permission is blocked, and on iPhone the app never asks permission to track you.</td></tr>
+<tr><th scope="row">Personalization</th><td>Non-personalized ads only: with every request, the app asks Google not to choose the ad based on your history or interests. Google may use the context (the app and the approximate location) and limit how often you see an ad. The app asks for ads suitable for all audiences.</td></tr>
+<tr><th scope="row">Consent</th><td>In the European Economic Area, the United Kingdom and Switzerland, the app shows Google's consent form before the first ad. You can change your choice at any time in Settings › About › "Ad privacy". The choice is stored by Google's SDK on the phone.</td></tr>
+<tr><th scope="row">Reporting an ad</th><td>"Report this ad", above the banner, and Settings › About › "Report an ad" open your email app with a message to support@mordobo.com already written: the ad's format, its ad unit, Google's response ID, the time, the app version and the system version. It only reaches us if you send it. It does not include your mood, your journal or your sessions.</td></tr>
+<tr><th scope="row">On the phone</th><td>The app keeps the date of the last full-screen ad and the date of the first day with ads, so that it shows no more than one a day and none in the first days. They do not leave the phone, except in its backup.</td></tr>
+<tr><th scope="row">More information</th><td>How Google uses information from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. Google's privacy policy is at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</td></tr>
+</tbody></table>
 </section>
 <section>
 <h2 id="3">3. What it is used for</h2>
@@ -197,9 +210,10 @@ footer .wrap { padding-top: 20px; padding-bottom: 32px; display: flex; flex-wrap
 <li>To schedule the local reminders you turn on.</li>
 <li>To let you export or delete what you saved.</li>
 <li>To download the public catalogue and check whether an app update is available.</li>
+<li>To show non-personalized ads, which keep the app free, and to look into what you tell us about an ad.</li>
 <li>To reply if you write to us, and to fix failures using the stores' reports.</li>
 </ul>
-<p>We do not build profiles for advertising and we do not make automated decisions that have legal effects on you. What the app suggests you practise is calculated on the phone from what you logged, and you can choose not to do it.</p>
+<p>We do not build profiles for advertising, we ask Google for non-personalized ads, and we do not make automated decisions that have legal effects on you. What the app suggests you practise is calculated on the phone from what you logged, and you can choose not to do it.</p>
 </section>
 <section>
 <h2 id="4">4. Legal basis</h2>
@@ -209,16 +223,18 @@ footer .wrap { padding-top: 20px; padding-bottom: 32px; display: flex; flex-wrap
 <li><strong>Catalogue and update checks:</strong> necessary for the app to work and stay current (GDPR art. 6.1.b).</li>
 <li><strong>Email:</strong> if you exercise a data-protection right, our obligation to handle it (art. 6.1.c); otherwise, our legitimate interest in replying (art. 6.1.f).</li>
 <li><strong>The stores' crash reports and this website's logs:</strong> legitimate interest in the app and the website working (art. 6.1.f).</li>
+<li><strong>Ads:</strong> your consent, collected by Google's form, to store or read information on the phone and for the advertising purposes you accept (GDPR art. 6.1.a and the rules on privacy in electronic communications). You can withdraw it at any time in "Ad privacy". If you do not give it, Google may show limited ads, with minimal use of data, under its own rules. What you send us when you report an ad: our legitimate interest in reviewing the ads you see (art. 6.1.f).</li>
 </ul>
 <p>In Mexico, the on-device processing is what is necessary to provide the service you ask for. In Colombia, your authorization by using the app (Law 1581 of 2012). In the Dominican Republic, what is necessary to provide the service (Law 172-13). In other countries, the basis your law provides.</p>
 </section>
 <section>
 <h2 id="5">5. Who it is shared with</h2>
-<p>We do not sell your data and we do not give it to advertising networks. These parties are involved:</p>
+<p>We do not sell your data. Your mood, journal, sessions and name never reach any advertising network. These parties are involved:</p>
 <ul>
 <li><strong>Google and Apple,</strong> which distribute the app on Google Play and the App Store, each under its own policy. They make the backup, in your account, if you have it turned on. We have no access.</li>
 <li><strong>Supabase,</strong> which receives the public-catalogue request in Frankfurt. It does not receive your mood, your journal or your name.</li>
 <li><strong>Expo,</strong> which receives the installation identifier and the technical data in section 2.5 in order to deliver updates.</li>
+<li><strong>Google (AdMob),</strong> which chooses and shows the ads, receives the data in section 2.6 and processes it under its own policy.</li>
 <li><strong>Google (Google Workspace),</strong> which stores, on our behalf, the email you send us.</li>
 <li><strong>GitHub, Inc.,</strong> which serves this website.</li>
 <li><strong>Whoever you choose</strong> when you export a copy: from the share sheet, that copy is under your control and under the policy of whoever receives it.</li>
@@ -226,14 +242,15 @@ footer .wrap { padding-top: 20px; padding-bottom: 32px; display: flex; flex-wrap
 </section>
 <section>
 <h2 id="6">6. International transfers</h2>
-<p>The catalogue request goes to Germany (European Union). The update check goes to Expo, which may process it in the United States. If you write to us, the email reaches us in the United States and may be stored on Google's servers in the United States or other countries. GitHub serves this website from the United States and other countries. For data that arrives from the European Economic Area, the United Kingdom and Switzerland, those providers state transfer mechanisms such as the Data Privacy Framework or standard contractual clauses, as described in their own policies. A Google or Apple backup may be stored in other countries, under their policy and your account.</p>
+<p>The catalogue request goes to Germany (European Union). The update check goes to Expo, which may process it in the United States. Ad requests go to Google, which may process them in the United States and other countries. If you write to us, the email reaches us in the United States and may be stored on Google's servers in the United States or other countries. GitHub serves this website from the United States and other countries. For data that arrives from the European Economic Area, the United Kingdom and Switzerland, those providers state transfer mechanisms such as the Data Privacy Framework or standard contractual clauses, as described in their own policies. A Google or Apple backup may be stored in other countries, under their policy and your account.</p>
 </section>
 <section>
 <h2 id="7">7. How long it is kept</h2>
 <ul>
 <li><strong>On the phone:</strong> until you use "Delete all", clear the app's storage in Android settings, or uninstall it (on iPhone, "Delete App"). "Offload App" on iPhone removes the app and can keep the data: to delete the data you have to delete the app.</li>
 <li><strong>Backups:</strong> Google's or Apple's own retention, not the button in the app. Deleting in the app does not instantly delete a backup that already exists. You can manage it in your Google account settings or, on iPhone, in Settings › your name › iCloud.</li>
-<li><strong>Installation identifier:</strong> for as long as that installation exists. Clearing storage or reinstalling creates another one. We cannot tie it to a person.</li>
+<li><strong>Installation identifier:</strong> for as long as that installation exists. On Android it is not included in the phone's backup: reinstalling the app, moving to a new phone or clearing its storage creates another one. On iPhone, restoring an iCloud or computer backup may bring the same one back; deleting the app and installing it again without a restore creates another one. We cannot tie it to a person.</li>
+<li><strong>Ads:</strong> Google keeps the data of ad requests under its own policy (<a href="https://policies.google.com/technologies/retention">policies.google.com/technologies/retention</a>). The two dates the app keeps on the phone (section 2.6) stay until you uninstall it; "Delete all" does not delete them, because they are not your data.</li>
 <li><strong>Email:</strong> as long as needed to handle your message and, after that, up to 3 years, so we can show how we handled the request.</li>
 <li><strong>Cached catalogue:</strong> public content, not your data. It is replaced when a new one arrives.</li>
 </ul>
@@ -246,6 +263,7 @@ footer .wrap { padding-top: 20px; padding-bottom: 32px; display: flex; flex-wrap
 <li><strong>Correction:</strong> your name, theme, language and reminders are changed in Settings. A single journal entry cannot be edited in this version: you can delete everything, or write to us and we will tell you what the options are.</li>
 <li><strong>Deletion:</strong> Settings › Your data › "Delete all". There is no account to delete.</li>
 <li><strong>Reminders:</strong> turn them off in Settings or in the phone's notification settings.</li>
+<li><strong>Ads:</strong> in the European Economic Area, the United Kingdom and Switzerland, change or withdraw your consent in Settings › About › "Ad privacy". For the data Google processes, you can exercise your rights with Google.</li>
 <li><strong>Objection and restriction:</strong> you can choose not to log a mood, turn reminders off, delete the data or stop using the app.</li>
 </ul>
 <p>For email you send us, you can exercise your rights by writing to us. We reply within the time your law sets: at most one month in the European Economic Area, unless extended. Exercising them is free.</p>
@@ -260,7 +278,7 @@ footer .wrap { padding-top: 20px; padding-bottom: 32px; display: flex; flex-wrap
 <ul>
 <li>The data is in the app's private storage. In ordinary conditions, the system stops other apps from reading it.</li>
 <li>The app does not add encryption of its own. The phone protects it with the screen lock and the system's encryption. Anyone who can use the unlocked phone can open the app.</li>
-<li>What travels over the network (the catalogue and the update check) uses HTTPS.</li>
+<li>What travels over the network (the catalogue, the update check and ad requests) uses HTTPS.</li>
 <li>The file you export contains your journal. Keep it and share it carefully.</li>
 </ul>
 </section>
@@ -274,7 +292,7 @@ footer .wrap { padding-top: 20px; padding-bottom: 32px; display: flex; flex-wrap
 </section>
 <section>
 <h2 id="12">12. Changes</h2>
-<p>If the processing changes, we will update the version and the date on this page, and we will say so in the store release notes of the version that includes the change, before it applies. This version has no purchases. If a paid plan is offered later, Google Play or the App Store will bill it, and we will update this policy before turning it on.</p>
+<p>If the processing changes, we will update the version and the date on this page, and we will say so in the store release notes of the version that includes the change, before it applies. Version 1.1 of this policy comes with version 1.1.0 of the app, the first with ads. This version has no purchases. If a paid plan is offered later, Google Play or the App Store will bill it, and we will update this policy before turning it on.</p>
 </section>
 <section>
 <h2 id="13">13. Notice</h2>
